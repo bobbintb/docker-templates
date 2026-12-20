@@ -30,7 +30,7 @@ Windows Pro N&#xD;
   <Category>Other:</Category>
   <WebUI>https://uupdump.net/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/bobbintb/docker-templates/master/bobbintb/uup-dumper.xml</TemplateURL>
-  <Icon>https://static.wikia.nocookie.net/logopedia/images/d/dd/Uupdump.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/bobbintb/docker-templates/main/images/uup-dumper-icon.svg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
